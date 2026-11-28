@@ -2,7 +2,7 @@
 
 Database **MySQL** untuk mengelola kegiatan praktikum di laboratorium: data dosen, mata kuliah, jadwal pertemuan, penugasan asisten laboratorium (aslab), presensi mahasiswa, tugas, dan penilaian. Dilengkapi **stored procedure**, **trigger**, dan **view** agar data tetap konsisten dan laporan bisa diambil dengan satu query.
 
-> Tugas Proyek Basis Data — Program Studi Informatika, Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang (UNSIKA).
+> Tugas Proyek Database Administration — Program Studi Informatika, Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang (UNSIKA).
 
 ---
 
